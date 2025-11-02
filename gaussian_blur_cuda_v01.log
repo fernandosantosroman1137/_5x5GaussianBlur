@@ -1,0 +1,27 @@
+[info] Applying 5x5 Gaussian blur to 2048x2048...
+[ok] Wrote: ./output/cuda_blurred.pgm
+5x5 Gaussian blur completed in 0.143616 ms
+Collecting data...
+Generating '/tmp/nsys-report-68c5.qdstrm'
+
+[1/1] [0%                          ] nsys_blur.nsys-rep
+[1/1] [0%                          ] nsys_blur.nsys-rep
+[1/1] [========40%                 ] nsys_blur.nsys-rep
+[1/1] [==================78%       ] nsys_blur.nsys-rep
+[1/1] [===================79%      ] nsys_blur.nsys-rep
+[1/1] [=====================89%    ] nsys_blur.nsys-rep
+[1/1] [========================100%] nsys_blur.nsys-rep
+[1/1] [========================100%] nsys_blur.nsys-rep
+Generated:
+	/home/user/Desktop/cuda/_5x5GaussianBlur/nsys_blur.nsys-rep
+Generating SQLite file nsys_blur.sqlite from nsys_blur.nsys-rep
+Processing [nsys_blur.sqlite] with [/opt/nvidia/nsight-systems/2025.3.2/host-linux-x64/reports/cuda_gpu_sum.py]... 
+
+ ** CUDA GPU Summary (Kernels/MemOps) (cuda_gpu_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)   Category                               Operation                            
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  -----------  ----------------------------------------------------------------
+     40.8          240,187          2  120,093.5  120,093.5       416   239,771    169,249.5  MEMORY_OPER  [CUDA memcpy Host-to-Device]                                    
+     38.6          227,067          1  227,067.0  227,067.0   227,067   227,067          0.0  MEMORY_OPER  [CUDA memcpy Device-to-Host]                                    
+     20.6          121,181          1  121,181.0  121,181.0   121,181   121,181          0.0  CUDA_KERNEL  convolve5x5_u8(const unsigned char *, unsigned char *, int, int)
+

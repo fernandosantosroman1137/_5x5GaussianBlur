@@ -1,0 +1,5 @@
+[info] Applying 5x5 Gaussian blur to 2048x2048...
+[ok] Wrote: ./output/cpp_blurred.pgm
+[timing] CPU single-thread: 612.662 ms
+[hint] Use this as the ground-truth reference when you port to CUDA.
+       For verification, compare CUDA output (PGM) byte-for-byte or via RMSE/PSNR.
